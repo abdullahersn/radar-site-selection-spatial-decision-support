@@ -27,6 +27,15 @@ This is a GIS-based spatial decision support workflow. It is not a full electrom
 - OpenSky state-vector CSV files
 - QGIS/OSGeo4W installation with `qgis_process`
 
+## Data Sources and Input Formats
+
+This workflow expects the following input data:
+
+- **ADS-B observations:** OpenSky Network state-vector CSV files. The CSV files should include at least aircraft identifier, longitude, latitude, and timestamp fields required by the preprocessing step.
+- **Digital Elevation Model (DEM):** A georeferenced DEM raster in GeoTIFF (`.tif`) format. In the thesis case study, an ALOS PALSAR DEM obtained from ASF Vertex was used, but another georeferenced DEM source may also be used if it has a valid coordinate reference system.
+- **Area of Interest (AOI):** A polygon vector layer in GeoPackage (`.gpkg`) or Shapefile (`.shp`) format.
+- **QGIS/OSGeo4W tools:** QGIS Processing tools must be available because the pipeline calls `gdal:viewshed` through `qgis_process`.
+
 ## Main Outputs
 
 - `tables/merged_clean_tm30.csv`
