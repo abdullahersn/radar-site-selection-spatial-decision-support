@@ -1,0 +1,15 @@
+name: radar-site-selection
+channels:
+  - conda-forge
+dependencies:
+  - python
+  - numpy
+  - pandas
+  - geopandas
+  - rasterio
+  - shapely
+  - pyproj
+  - scikit-learn
+  - openpyxl
+  - affine
+  - pyogrio
